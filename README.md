@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚗 License Plate Detection — AI & Expert Systems Mini Project
 
 ## 🧠 Project Overview
@@ -137,3 +138,6 @@ Integrate deep learning for more accurate plate localization
 Build a front-end dashboard for displaying detection logs
 
 Add voice alerts when an unregistered plate is detected
+=======
+# AIES_Project
+>>>>>>> origin/main
